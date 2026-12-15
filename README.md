@@ -88,4 +88,4 @@ Resolve360 is an **independent implementation**. It is not a port, decompilation
 Not affiliated with or endorsed by Blackmagic Design, Insta360 or the KartaVR / Kartaverse project. DaVinci Resolve, Fusion and Insta360 are trademarks of their respective owners. This software is provided as is, without warranty.
 
 ## License
-Resolve360 is licensed under the GNU General Public License v2.0 (GPL-2.0). See [LICENSE](LICENSE).
+Resolve360 is licensed under the GNU General Public License v3.0 (GPL-3.0). See [LICENSE](LICENSE).
